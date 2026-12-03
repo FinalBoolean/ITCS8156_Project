@@ -1,0 +1,19 @@
+# Data access
+kagglehub[pandas-datasets]
+
+# Data handling
+numpy
+pandas
+pyarrow
+
+matplotlib
+seaborn
+
+scikit-learn
+
+torch
+
+# Notebook environment
+jupyterlab
+ipykernel
+tqdm

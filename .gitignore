@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (the dataset is ~20M rows; load it from Kaggle instead of committing it)
+data/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.npz
+*.npy
+
+# Kaggle credentials (never commit these)
+kaggle.json
+.kaggle/
+
+# Model checkpoints and training logs
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+runs/
+lightning_logs/
+wandb/
+
+# Environment files
+.env
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Report drafts
+*.docx
